@@ -38,7 +38,7 @@
 }
 
 .site-university-logo {
-  height: 40px;
+  height: 36px;
   width: auto;
   object-fit: contain;
 }
@@ -103,6 +103,16 @@
   margin-left: 8px;
   padding-left: 16px;
   border-left: 1px solid #d5dce3;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.site-center-logo {
+  height: 22px;
+  width: auto;
+  flex-shrink: 0;
 }
 
 @media (max-width: 1150px) {
@@ -142,6 +152,12 @@
     margin-left: 0;
     padding-left: 8px;
     font-size: 12px;
+
+    gap: 6px;
+  }
+
+  .site-center-logo {
+    height: 16px;
   }
 
   .site-nav {
