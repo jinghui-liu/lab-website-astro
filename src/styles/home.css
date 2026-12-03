@@ -265,6 +265,16 @@ nav .join-us:hover {
   width: 84%;
   max-width: 1050px;
   margin: 0 auto;
+  /* "Our Mission" lands with the text just below the fixed header,
+     instead of leaving the section's top padding in view. */
+  scroll-margin-top: 120px;
+}
+
+@media (max-width: 1150px) {
+  /* Header wraps to two rows here, so it is taller. */
+  .mission-content {
+    scroll-margin-top: 170px;
+  }
 }
 
 .mission-scroll-prompt {
